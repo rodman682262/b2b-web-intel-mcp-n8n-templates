@@ -1,6 +1,6 @@
 # B2B Website Intelligence, SEO/GEO, Shopify, SEC EDGAR & Public Data — MCP & n8n Templates
 
-Production-ready **Model Context Protocol (MCP)** configurations, **n8n / Make automation blueprints**, and **REST API** examples across **9 live Apify Actors** and **4 live RapidAPI Hub subscriptions** — built for B2B lead enrichment, AI-Search (GEO) auditing, Shopify store intelligence, SEC EDGAR financials, UK Companies House, ClinicalTrials, and technical SEO monitoring.
+Production-ready **Model Context Protocol (MCP)** server (`server.py` + `Dockerfile`), **n8n / Make automation blueprints**, and **REST API** examples across **9 live Apify Actors** and **9 live RapidAPI Hub subscriptions** (18 live endpoints) — built for B2B lead enrichment, AI-Search (GEO) auditing, Shopify store intelligence, SEC EDGAR financials, UK Companies House, ClinicalTrials, and technical SEO monitoring.
 
 Zero headless-browser bloat • Fast async HTTP/JSON • Pay-per-event or low-cost monthly API plans.
 
@@ -22,7 +22,7 @@ Zero headless-browser bloat • Fast async HTTP/JSON • Pay-per-event or low-co
 
 ---
 
-## 2. Live RapidAPI Hub Subscriptions (Monthly REST APIs — Free Tier Included)
+## 2. Live RapidAPI Hub Subscriptions (9 Monthly REST APIs — Free Tier Included)
 
 | API Listing | Category | Plans | RapidAPI Link |
 |---|---|---|---|
@@ -30,6 +30,11 @@ Zero headless-browser bloat • Fast async HTTP/JSON • Pay-per-event or low-co
 | **Shopify Store Catalog, Discounts & Apps** | eCommerce | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/shopify-store-catalog-discounts-apps) |
 | **SEC EDGAR XBRL Financials & Form 4 Filings** | Finance | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/sec-edgar-xbrl-financials-form-4-filings) |
 | **Website Tech Stack, Ad Pixels & DMARC Intel** | Tools | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/website-tech-stack-ad-pixels-dmarc-intel) |
+| **RSS, Atom & Sitemap to Clean LLM Markdown API** | AI / ML | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/rss-atom-sitemap-to-clean-llm-markdown-api) |
+| **Fast Broken Link, 404 & Redirect Chain Checker** | Tools | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/fast-broken-link-404-redirect-chain-checker) |
+| **UK Companies House Register & Active Officers** | Business | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/uk-companies-house-register-active-officers) |
+| **Domain WHOIS, RDAP, DNS, SSL & DMARC Email Intel** | Cybersecurity | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/domain-whois-rdap-dns-ssl-dmarc-email-intel) |
+| **ClinicalTrials.gov Studies, Pharma & Biotech API** | Medical | `$0 / $9 / $29 / $99` | [Open on RapidAPI](https://rapidapi.com/rodman682262/api/clinicaltrials-gov-studies-pharma-biotech-api) |
 
 ---
 
