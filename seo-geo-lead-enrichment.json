@@ -1,0 +1,57 @@
+{
+  "name": "B2B SEO & AI-Search (GEO) Agency Lead Qualifier (RapidAPI / Apify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            { "name": "domain", "value": "stripe.com" }
+          ]
+        }
+      },
+      "id": "set-domain",
+      "name": "Set Prospect Domain",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 2,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://website-seo-geo-tech-stack-domain-b2b-data.p.rapidapi.com/v1/seo-geo-audit",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "url", "value": "={{ $json.domain }}" }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "REPLACE_WITH_YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "website-seo-geo-tech-stack-domain-b2b-data.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "audit-api",
+      "name": "Run SEO & AI-Search GEO Audit",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [680, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": { "main": [[{ "node": "Set Prospect Domain", "type": "main", "index": 0 }]] },
+    "Set Prospect Domain": { "main": [[{ "node": "Run SEO & AI-Search GEO Audit", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": {}
+}

@@ -1,0 +1,45 @@
+{
+  "name": "SEC EDGAR 10-K / 10-Q & Form 4 Insider Filing Digest (RapidAPI)",
+  "nodes": [
+    {
+      "parameters": {
+        "rule": { "interval": [{ "field": "hours", "hoursInterval": 24 }] }
+      },
+      "id": "schedule",
+      "name": "Daily Market Open Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "https://sec-edgar-xbrl-financials-form-4-filings.p.rapidapi.com/v1/sec-edgar",
+        "sendQuery": true,
+        "queryParameters": {
+          "parameters": [
+            { "name": "ticker", "value": "AAPL" },
+            { "name": "max_filings", "value": "10" }
+          ]
+        },
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            { "name": "x-rapidapi-key", "value": "REPLACE_WITH_YOUR_RAPIDAPI_KEY" },
+            { "name": "x-rapidapi-host", "value": "sec-edgar-xbrl-financials-form-4-filings.p.rapidapi.com" }
+          ]
+        }
+      },
+      "id": "sec-api",
+      "name": "Fetch SEC EDGAR Filings & XBRL",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [480, 300]
+    }
+  ],
+  "connections": {
+    "Daily Market Open Trigger": { "main": [[{ "node": "Fetch SEC EDGAR Filings & XBRL", "type": "main", "index": 0 }]] }
+  },
+  "active": false,
+  "settings": {}
+}
