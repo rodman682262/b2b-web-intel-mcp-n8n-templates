@@ -12,3 +12,5 @@ jobs:
       - name: Ping public /health endpoint
         run: |
           curl -fsS --max-time 60 https://tsfm-web-intel-api.onrender.com/health
+          echo ""
+          curl -fsS --max-time 60 https://tsfm-shopify-geo-app.onrender.com/health
